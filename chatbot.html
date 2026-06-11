@@ -13,21 +13,33 @@
     <script type="text/babel">
         function ChatInput() {
             return (
-                <div>
-                    <input />
+                <>
+                    <input placeholder="Send a message to the chatbot" size="30"/>
+
                     <button>Send</button>
+                </>
+            );
+        }
+
+        function ChatMessage(props) {
+            console.log(props);
+            return (
+                <div>
+                    hello chatbot
+                    <img src="user.png" width="50"/>
                 </div>
             );
         }
 
-        const div=(
-            <div>
+        const app =(
+            <>
                 <h1>Chatbot</h1>
-                {ChatInput()}
-            </div>
+                <ChatInput />
+                <ChatMessage message="hello chatbot"/>
+            </>
         )
       const container = document.querySelector('.js-container');
-      ReactDOM.createRoot(container).render(div);
+      ReactDOM.createRoot(container).render(app);
     </script>
   </body>
 </html>
