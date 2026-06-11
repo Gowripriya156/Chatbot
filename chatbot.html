@@ -53,30 +53,34 @@
             );
         }
 
-        const app =(
-            <>
-                <h1>Chatbot</h1>
-                <ChatInput />
-                <ChatMessage
-                    message="hello chatbot"
-                    sender="user" 
-                />
-                <ChatMessage 
-                    message="Hello! How can I help you?"
-                    sender="robot" 
-                />
-                <ChatMessage
-                    message="Can you get me today's date?"
-                    sender="user" 
-                />
-                <ChatMessage
-                    message="Today is June 11"
-                    sender="robot" 
-                />
-            </>
-        )
+        function App() {
+            return (
+                <>
+                    <h1>Chatbot</h1>
+                    <ChatInput />
+                    <ChatMessage
+                        message="hello chatbot"
+                        sender="user" 
+                    />
+                    <ChatMessage 
+                        message="Hello! How can I help you?"
+                        sender="robot" 
+                    />
+                    <ChatMessage
+                        message="Can you get me today's date?"
+                        sender="user" 
+                    />
+                    <ChatMessage
+                        message="Today is June 11"
+                        sender="robot" 
+                    />
+                </>
+            );
+        }
+
+        
       const container = document.querySelector('.js-container');
-      ReactDOM.createRoot(container).render(app);
+      ReactDOM.createRoot(container).render(<App />);
     </script>
   </body>
 </html>
